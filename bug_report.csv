@@ -1,0 +1,3 @@
+Bug ID,Description,Steps to Reproduce,Expected Result,Actual Result,Status
+BUG01,Minor delay in login button response,Enter credentials and click Login,Should log in instantly,2-sec delay observed,Open
+BUG02,Error message text not centered,Enter invalid password,Message should be centered,Appears slightly off,Open

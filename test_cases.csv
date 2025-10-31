@@ -1,0 +1,6 @@
+Test Case ID,Scenario,Steps,Expected Result,Actual Result,Status
+TC01,Valid login,Enter valid username “student” and password “Password123”,Dashboard should open,Logged in successfully,Pass
+TC02,Invalid password,"Enter valid username, wrong password",Error message “Your password is invalid!”,Error displayed,Pass
+TC03,Blank fields,Click Login with empty fields,Validation message should appear,Validation message appears,Pass
+TC04,Invalid email format,Enter “student@”,Error message shown,Error displayed,Pass
+TC05,SQL Injection,Input ' OR 1=1; --,Should not login,Login blocked,Pass
